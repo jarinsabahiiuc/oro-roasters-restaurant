@@ -1,0 +1,47 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.webapp-logs/
+*.log
+.DS_Store
+
+# Private keys and certificates: never commit these. Secrets go in Web Admin →
+# Secrets (env.secret), not in the repo.
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local development and private working files
+work/
+.env.txt
+.env.local
+.env.*.local
+
+# Backups and temporary files
+*.bak
+*.before-key
+*.tmp
+*.temp
+
+# Test and coverage output
+coverage/
+playwright-report/
+test-results/
+
+# Local database files
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+
+# OS and editor files
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary schema backups
+*.before-checkout-fields
