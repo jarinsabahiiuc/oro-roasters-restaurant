@@ -96,11 +96,3 @@ The application includes a manual mobile wallet payment workflow. Customers subm
 ## Project Status
 
 The project is under active development and final verification. Production deployment and hosting readiness have not yet been confirmed.
-
-## Repository
-
-[GitHub Repository](https://github.com/jarinsabahiiuc/oro-roasters-restaurant)
-
----
-
-*Developed for ORO Roasters.*
